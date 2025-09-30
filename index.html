@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#818cf8", // A more subdued purple
+                        "primary-darker": "#6366f1", // For hover/active states
+                        "background-light": "#F7F8FA",
+                        "background-dark": "#121212",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E1E1E",
+                        "text-light": "#1C1C1E",
+                        "text-dark": "#E5E5E7",
+                        "subtle-light": "#6B7280",
+                        "subtle-dark": "#9CA3AF",
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-dark">
+<div class="min-h-screen">
+<header class="bg-surface-dark shadow-sm sticky top-0 z-50">
+<div class="container mx-auto px-4 py-4 flex justify-between items-center">
+<div>
+<svg fill="none" height="40" viewBox="0 0 119 46" width="100" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 46V0H13.11V34.5H32.07V46H0Z" fill="#818cf8"></path>
+<path d="M41.599 46L58.629 23L41.599 0H56.599L67.889 14.72L79.179 0H94.179L77.149 23L94.179 46H79.179L67.889 30.6L56.599 46H41.599Z" fill="#818cf8"></path>
+<path d="M86.5332 46V0H118.093V11.5H99.6432V17.25H117.013V28.75H99.6432V34.5H118.093V46H86.5332Z" fill="#818cf8"></path>
+</svg>
+</div>
+<div class="flex items-center space-x-2">
+<button class="bg-primary hover:bg-primary-darker text-white font-medium py-2 px-4 rounded-lg text-sm transition-colors">Book</button>
+<button class="bg-primary/20 hover:bg-primary/30 text-primary p-2 rounded-lg transition-colors">
+<span class="material-icons text-xl">call</span>
+</button>
+<button class="hidden md:block bg-primary/20 hover:bg-primary/30 text-primary font-medium py-2 px-4 rounded-lg text-sm transition-colors">Join Us</button>
+<button class="text-text-dark p-2 rounded-lg">
+<span class="material-icons text-2xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-4 py-8">
+<h1 class="text-3xl font-bold text-text-dark mb-6">Book Your Journey</h1>
+<div class="flex items-center justify-between mb-8">
+<div class="flex flex-col items-center">
+<div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold">1</div>
+<p class="text-primary font-medium text-sm mt-1">Journey</p>
+</div>
+<div class="flex-1 h-0.5 bg-gray-700 mx-2"></div>
+<div class="flex flex-col items-center opacity-50">
+<div class="w-8 h-8 bg-gray-600 text-text-dark rounded-full flex items-center justify-center font-bold">2</div>
+<p class="text-subtle-dark font-medium text-sm mt-1">Vehicle</p>
+</div>
+<div class="flex-1 h-0.5 bg-gray-700 mx-2"></div>
+<div class="flex flex-col items-center opacity-50">
+<div class="w-8 h-8 bg-gray-600 text-text-dark rounded-full flex items-center justify-center font-bold">3</div>
+<p class="text-subtle-dark font-medium text-sm mt-1">Info</p>
+</div>
+<div class="flex-1 h-0.5 bg-gray-700 mx-2"></div>
+<div class="flex flex-col items-center opacity-50">
+<div class="w-8 h-8 bg-gray-600 text-text-dark rounded-full flex items-center justify-center font-bold">4</div>
+<p class="text-subtle-dark font-medium text-sm mt-1">Pay</p>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<label class="text-sm font-medium text-subtle-dark" for="pickup">PICKUP LOCATION</label>
+<div class="relative mt-1">
+<span class="material-icons absolute left-3 top-1/2 -translate-y-1/2 text-primary">location_on</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-dark border border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-text-dark placeholder-subtle-dark" id="pickup" placeholder="Enter Pickup Location" type="text"/>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-subtle-dark" for="dropoff">DROP OFF LOCATION</label>
+<div class="relative mt-1">
+<span class="material-icons absolute left-3 top-1/2 -translate-y-1/2 text-primary">pin_drop</span>
+<input class="w-full pl-10 pr-4 py-3 bg-surface-dark border border-gray-600 rounded-lg focus:ring-primary focus:border-primary text-text-dark placeholder-subtle-dark" id="dropoff" placeholder="Enter Dropoff Location" type="text"/>
+</div>
+</div>
+<div>
+<label class="text-sm font-medium text-subtle-dark">DATE AND TIME</label>
+<div class="grid grid-cols-2 gap-4 mt-1">
+<button class="w-full flex items-center justify-center py-3 bg-primary text-white rounded-lg font-semibold hover:bg-primary-darker transition-colors">
+<span class="material-icons mr-2">check_circle</span>
+                            ASAP
+                        </button>
+<button class="w-full flex items-center justify-center py-3 bg-surface-dark border border-gray-600 text-text-dark rounded-lg font-semibold hover:bg-gray-700 transition-colors">
+<span class="material-icons mr-2">schedule</span>
+                            Prebook
+                        </button>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-lg flex items-center justify-center text-lg hover:bg-primary-darker transition-colors">
+                    Continue to Vehicle Selection
+                    <span class="material-icons ml-2">arrow_forward</span>
+</button>
+<p class="text-center text-sm text-subtle-dark mt-3">See pricing on next step</p>
+</div>
+</main>
+</div>
+</body></html>
